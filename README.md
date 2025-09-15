@@ -1,7 +1,12 @@
 # Seismic_Rock_Tunnel_Design_Tool
 
-This repository contains an Excel-based tool that assists engineers in designing tunnels in rock masses following Indian Standards IS 13365 (Part 2): 2019 and IS 15026 (Part 1): 2022.
-Link to view: https://drive.google.com/file/d/167lh0cMTBJbb6aV4gkcY6WJhOwN09XuL/view?usp=sharing 
+This repository contains an Excel-based tool that assists engineers in designing tunnels in rock masses following Indian Standards IS 13365 (Part 2): 2019 and IS 15026 (Part 1): 2022. 
+
+## 📊 Access to Design Tool
+
+**Current Status**: Under peer review
+
+**View-Only Access**: https://docs.google.com/spreadsheets/d/1j_Vg5ZhvnwBiLhWc51lcMRfSjL3N11Sz/edit?usp=sharing&ouid=117677229997847145140&rtpof=true&sd=true 
 
 ## 📋 Overview
 
