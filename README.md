@@ -4,7 +4,7 @@ This repository contains an Excel-based tool that assists engineers in designing
 #📋 Overview
 The Seismic Rock Tunnel Design Tool provides a comprehensive framework for:
 
--->Seismic design of tunnels in rock masses
--->Calculation of support requirements based on rock mass quality
--->Assessment of tunnel stability under earthquake loading
--->Compliance with latest Indian Standards for tunnel construction
+1. Seismic design of tunnels in rock masses
+2. Calculation of support requirements based on rock mass quality
+3. Assessment of tunnel stability under earthquake loading
+4. Compliance with latest Indian Standards for tunnel construction
