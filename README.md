@@ -48,7 +48,7 @@ The input files of the seismic hazard analysis of both papers are in [Seismic_Ha
 
 ## Licence
 
-No licence has been chosen for this repository, so the [default copyright rules](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) apply. DARTS has its own licence.
+No licence has been chosen for this repository, so the [default copyright rules](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) apply. DARTS is released under the MIT License.
 
 ## Contact
 
